@@ -1,0 +1,30 @@
+[
+  {
+    "device_id": "dev-gA-lE",
+    "group_id": "group_alpha",
+    "group_name": "设备组A",
+    "location_id": "loc_east",
+    "location_name": "华东·上海"
+  },
+  {
+    "device_id": "dev-gA-lW",
+    "group_id": "group_alpha",
+    "group_name": "设备组A",
+    "location_id": "loc_west",
+    "location_name": "华西·成都"
+  },
+  {
+    "device_id": "dev-gB-lE",
+    "group_id": "group_beta",
+    "group_name": "设备组B",
+    "location_id": "loc_east",
+    "location_name": "华东·上海"
+  },
+  {
+    "device_id": "dev-gB-lW",
+    "group_id": "group_beta",
+    "group_name": "设备组B",
+    "location_id": "loc_west",
+    "location_name": "华西·成都"
+  }
+]
